@@ -3,14 +3,14 @@
 Demo para probar entre amigos. Un juego de **Biofrutas**.
 
 ## Descargar
-Ve a **Releases** (a la derecha) y baja el instalador de la versión más reciente (ahora la **0.3.0**). Solo se mantiene la última versión.
+Ve a **Releases** (a la derecha) y baja el instalador de la versión más reciente (ahora la **0.4.0**). Solo se mantiene la última versión.
 
 ## Instalar
 - Solo Windows 10 u 11 de 64 bits. No necesita permisos de administrador.
 - Windows puede avisar con «Windows protegió su PC» porque el instalador no lleva firma digital: pulsa **Más información → Ejecutar de todas formas**.
 
 ## Jugar
-Teclado y ratón. Pedalea con A D (o ← →), **W** saltar, **S** agacharse, **E** rebuscar/usar, **Q** comer, **R** emisora, **Espacio** en los tirones. Todas las teclas se pueden cambiar en **Ajustes**. La demo dura 5 jornadas.
+Teclado y ratón. Pedalea con A D (o ← →), **Espacio** saltar, **Ctrl izquierdo** agacharse, **Mayús** turbo, **F** golpear con el palo federado, **E** rebuscar/usar, **Q** comer, **R** emisora, **Espacio** en los tirones. Todas las teclas se pueden cambiar en **Ajustes**. La demo dura 5 jornadas.
 
 ## Si algo falla
 El juego se recupera solo y guarda el error en `%APPDATA%\Buscadores de Escombros\errores.log`. Pásame ese archivo.
