@@ -3,7 +3,7 @@
 Demo para probar entre amigos. Un juego de **Biofrutas**.
 
 ## Descargar
-Ve a **Releases** (a la derecha) y baja el instalador de la versión más reciente (ahora la **0.3.0**). Solo se mantiene la última versión..
+Ve a **Releases** (a la derecha) y baja el instalador de la versión más reciente (ahora la **0.3.0**). Solo se mantiene la última versión.
 
 ## Instalar
 - Solo Windows 10 u 11 de 64 bits. No necesita permisos de administrador.
