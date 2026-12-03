@@ -2,6 +2,16 @@
 
 Un juego de **Biofrutas**. Aquí van las novedades de cada versión, de la más nueva a la más antigua.
 
+## 0.11.0 — Bots en el online y arreglos
+- **Bots en el online:** el anfitrión elige cuántos rivales del PC añadir («Bots» en la sala). En los modos por equipos completan los equipos (por ejemplo, un 2 contra 2 con 3 amigos y 1 bot). Todos los ven, se les puede pegar y rematar, se vengan de quien les pega, cuentan en la clasificación y pueden ganar.
+- **Barra de vida de los rivales:** encima de cada rival y de cada jugador sale su vida con el número y los corazones que le quedan. Parpadea al recibir un golpe.
+- **Salir al menú principal desde la pausa (Esc)** pide confirmación: «¿Seguro que quieres salir?».
+- **Menú principal:** los botones se reparten solos y quedan centrados.
+- **Golpe especial más visible:** al empezar cada jornada te recuerda la tecla (G) y el golpe de tu personaje, y su recuadro parpadea «¡PULSA G!» cuando está listo.
+- **Instalador:** ahora siempre deja elegir la carpeta donde instalar el juego.
+- **Arreglo del online:** si alguien intentaba entrar justo después de crearse la partida, Windows se quedaba varios minutos sin encontrarla. Ahora entra en cuanto la partida está lista.
+- **Arreglo:** desde la 0.7 los rivales del PC pegaban y se peleaban al doble de velocidad de lo previsto.
+
 ## 0.10.0 — Modos de juego online
 - Al crear la partida, el anfitrión elige el **modo**:
   - **Todos contra todos** (hasta 6, como hasta ahora).
