@@ -3,7 +3,7 @@
 Demo para probar entre amigos. Un juego de **Biofrutas**.
 
 ## Descargar
-Ve a **Releases** (a la derecha) y baja el instalador de la versión más reciente (ahora la **0.9.0**). Solo se mantiene la última versión.
+Ve a **Releases** (a la derecha) y baja el instalador de la versión más reciente (ahora la **0.10.0**). Solo se mantiene la última versión.
 
 ## Novedades
 Mira [CHANGELOG.md](CHANGELOG.md) para ver todo lo nuevo de cada versión.
@@ -18,7 +18,7 @@ Teclado y ratón. Pedalea con A D (o ← →), **Espacio** saltar (dos veces: do
 ## Jugar online con amigos (nuevo en la 0.7)
 - **Quien crea la partida:** menú → **Crear partida** → **Crear partida online**. En unos segundos sale un código de 4 palabras: pulsa **Copiar código** y pásaselo a tus amigos (por WhatsApp, por ejemplo). Tu PC hace de servidor: no cierres el juego mientras jugáis.
 - **Los demás:** menú → **Jugar online** → pega el código (Ctrl+V) y pulsa **Entrar**.
-- Hasta 6 jugadores, cada uno en su zona. Os podéis pegar con el palo: 3 vidas y gana el último en pie.
+- Modos: todos contra todos (hasta 6) o por equipos (1 contra 1, 2 contra 2 y 3 contra 3). Cada uno en su zona. Os podéis pegar con el palo: 3 vidas y gana el último en pie.
 - Si Windows pregunta por el firewall al crear la partida, puedes permitirlo.
 
 ## Si algo falla

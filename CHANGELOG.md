@@ -2,6 +2,15 @@
 
 Un juego de **Biofrutas**. Aquí van las novedades de cada versión, de la más nueva a la más antigua.
 
+## 0.10.0 — Modos de juego online
+- Al crear la partida, el anfitrión elige el **modo**:
+  - **Todos contra todos** (hasta 6, como hasta ahora).
+  - **1 contra 1**, **2 contra 2** y **3 contra 3**, por equipos.
+- En los modos por equipos, cada jugador entra en el **equipo rojo** o en el **azul** (en el que haya menos gente) y puede cambiarse con el botón «Cambiar» de su tarjeta. Para empezar tiene que haber el mismo número en cada equipo.
+- **No se puede pegar a los compañeros:** ni con el palo ni con los golpes especiales. Encima de tu compañero pone «COMPAÑERO» y debajo de cada jugador sale el color de su equipo.
+- **Gana el último equipo que tenga a alguien en pie.** Si se acaba el tiempo, gana el equipo que más ha vendido entre todos sus jugadores.
+- El Rastro y la clasificación final muestran lo que ha vendido cada equipo.
+
 ## 0.9.0 — Remates y sombras
 - **Cada personaje remata a su manera** cuando quita la última vida a alguien, con sangre estilo dibujos animados:
   - El Colchones: **¡HEADSHOT!** (la cabeza sale volando).
