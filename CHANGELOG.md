@@ -1,0 +1,30 @@
+# Novedades de Buscadores de Escombros
+
+Un juego de **Biofrutas**. Aquí van las novedades de cada versión, de la más nueva a la más antigua.
+
+## 0.8.0 — Personajes y golpes especiales
+- **Elige tu buscador entre 6 personajes:** El Colchones, Lola Cajones, Pepe Tornillos, La Reina del Somier, Tito Radiocasete y la nueva **Maruja Carrito**. Se eligen en el menú («Personaje»), en la tienda y en la sala de la partida online.
+- **Todos están equilibrados:** cada uno reparte los mismos puntos entre velocidad, fuerza del palo, duración del turbo y vida, y tiene una cualidad que el resto no tiene:
+  - El Colchones: si le tumban, pierde solo un tercio del cajón.
+  - Lola: rebusca haciendo un 25 % menos de ruido.
+  - Pepe: su palo se gasta la mitad de rápido.
+  - La Reina: la comida le cura el doble.
+  - Tito: coger a ritmo vale ×1,8.
+  - Maruja: vende un 10 % más caro en el Rastro.
+- **Sube de nivel a tu personaje:** gana experiencia con lo que vendes jugando con él, y cada nivel da un punto para mejorar la habilidad que quieras.
+- **Golpes especiales** (tecla **G**, se recargan en 18 s). Cada personaje tiene el suyo: Colchonazo, Lluvia de cajones, Llave inglesa, Rebote real, Bafle a tope y Carritazo. Los de los demás se compran en la nueva pestaña **Golpes** de la tienda, y solo se puede llevar uno equipado.
+- El juego recuerda tu nombre para jugar online.
+- El instalador dice quién ha hecho el juego.
+
+## 0.7.0 — Online con amigos
+- **Modo online para jugar desde casa:** quien crea la partida pasa un código de 4 palabras y los demás lo pegan en «Jugar online». Hasta 6 jugadores.
+- Misma calle para todos, cada uno con su zona. Lo que coge uno de un contenedor desaparece para los demás.
+- Os podéis pegar con el palo: 3 vidas y **gana el último en pie**.
+- Los rivales del ordenador se pelean entre ellos.
+
+## 0.6.1 — Último en pie
+- Los rivales también tienen 3 vidas: si los eliminas a todos, ganas la jornada.
+- Arreglos visuales en la tienda (palos), en el modo espectador y en el cajón grande.
+
+## 0.6.0
+- 3 ranuras para guardar partida, tienda por niveles, economía más dura, 3 vidas y modo espectador.
