@@ -3,7 +3,7 @@
 Demo para probar entre amigos. Un juego de **Biofrutas**.
 
 ## Descargar
-Ve a **Releases** (a la derecha) y baja el instalador de la versión más reciente (ahora la **0.6.1**). Solo se mantiene la última versión.
+Ve a **Releases** (a la derecha) y baja el instalador de la versión más reciente (ahora la **0.7.0**). Solo se mantiene la última versión.
 
 ## Instalar
 - Solo Windows 10 u 11 de 64 bits. No necesita permisos de administrador.
@@ -11,6 +11,12 @@ Ve a **Releases** (a la derecha) y baja el instalador de la versión más recien
 
 ## Jugar
 Teclado y ratón. Pedalea con A D (o ← →), **Espacio** saltar (dos veces: doble salto), **Ctrl izquierdo** agacharse, **Mayús** turbo, **F** golpear con el palo federado, **E** rebuscar/usar, **Q** comer, **R** emisora, **Espacio** en los tirones. Todas las teclas se pueden cambiar en **Ajustes**. La demo dura 5 jornadas. Tú y cada rival tenéis 3 vidas: si eliminas a todos, ganas la jornada.
+
+## Jugar online con amigos (nuevo en la 0.7)
+- **Quien crea la partida:** menú → **Crear partida** → **Crear partida online**. En unos segundos sale un código de 4 palabras: pulsa **Copiar código** y pásaselo a tus amigos (por WhatsApp, por ejemplo). Tu PC hace de servidor: no cierres el juego mientras jugáis.
+- **Los demás:** menú → **Jugar online** → pega el código (Ctrl+V) y pulsa **Entrar**.
+- Hasta 6 jugadores, cada uno en su zona. Os podéis pegar con el palo: 3 vidas y gana el último en pie.
+- Si Windows pregunta por el firewall al crear la partida, puedes permitirlo.
 
 ## Si algo falla
 El juego se recupera solo y guarda el error en `%APPDATA%\Buscadores de Escombros\errores.log`. Pásame ese archivo.
