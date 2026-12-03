@@ -2,6 +2,13 @@
 
 Un juego de **Biofrutas**. Aquí van las novedades de cada versión, de la más nueva a la más antigua.
 
+## 0.12.0 — Más sangre, golpes más fuertes y nuevo tirón
+- **Vender en el Rastro a media jornada** ahora solo cuesta **8 segundos** (antes 30).
+- **Los golpes especiales quitan el doble de vida** (Colchonazo 44, Lluvia de cajones 36, Llave inglesa 70, Rebote real 40, Bafle a tope 18, Carritazo 50). Además, suben con la fuerza del personaje.
+- El daño del palo federado sigue subiendo con cada palo mejor de la tienda y con la mejora «Punta».
+- **Cada golpe hace saltar gotas de sangre**, y los personajes **se van llenando de cortes y moratones** según pierden vida. Si desactivas «Sangre y remates» en Ajustes, no sale.
+- **Nuevo tirón:** ya no hay que seguir el ritmo. Gana quien llene antes su barra **pulsando E lo más rápido que pueda**.
+
 ## 0.11.0 — Bots en el online y arreglos
 - **Bots en el online:** el anfitrión elige cuántos rivales del PC añadir («Bots» en la sala). En los modos por equipos completan los equipos (por ejemplo, un 2 contra 2 con 3 amigos y 1 bot). Todos los ven, se les puede pegar y rematar, se vengan de quien les pega, cuentan en la clasificación y pueden ganar.
 - **Barra de vida de los rivales:** encima de cada rival y de cada jugador sale su vida con el número y los corazones que le quedan. Parpadea al recibir un golpe.
