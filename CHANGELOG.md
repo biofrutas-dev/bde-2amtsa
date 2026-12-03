@@ -2,6 +2,18 @@
 
 Un juego de **Biofrutas**. Aquí van las novedades de cada versión, de la más nueva a la más antigua.
 
+## 0.9.0 — Remates y sombras
+- **Cada personaje remata a su manera** cuando quita la última vida a alguien, con sangre estilo dibujos animados:
+  - El Colchones: **¡HEADSHOT!** (la cabeza sale volando).
+  - Lola: **¡SIN BRAZO!**
+  - Pepe: **¡SIN PIERNA!**
+  - La Reina: **¡OJO FUERA!**
+  - Tito: **¡PARTIDO EN DOS!**
+  - Maruja: **¡ATROPELLADO!** (lo deja plano).
+- La sangre se queda en la acera hasta que acaba la jornada.
+- **Sombras** en bicis, personajes, contenedores, casa, farolas y edificios.
+- Nueva opción en **Ajustes → Gráficos → «Sangre y remates»**: si la desactivas, los eliminados desaparecen en una nube de humo, sin sangre.
+
 ## 0.8.0 — Personajes y golpes especiales
 - **Elige tu buscador entre 6 personajes:** El Colchones, Lola Cajones, Pepe Tornillos, La Reina del Somier, Tito Radiocasete y la nueva **Maruja Carrito**. Se eligen en el menú («Personaje»), en la tienda y en la sala de la partida online.
 - **Todos están equilibrados:** cada uno reparte los mismos puntos entre velocidad, fuerza del palo, duración del turbo y vida, y tiene una cualidad que el resto no tiene:
